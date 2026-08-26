@@ -28,6 +28,6 @@ Along with explanations for each of its features, this wiki will provide guidanc
 
 
 # Next Steps
-[wip]
+[Project Installation](https://github.com/FlipThoseTitle/Vectorier-Editor/wiki/Project-Installation)
 
 **This Wiki isn't refined and finalized yet, and may contain missing information or inproper formatting.**
