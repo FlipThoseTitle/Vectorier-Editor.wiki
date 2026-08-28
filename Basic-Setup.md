@@ -1,1 +1,122 @@
-[wip]
+# Basic Setup
+
+After installing the Vectorier Editor project, there are a few settings you should configure before starting to create your own levels.
+
+This page covers the basic setup recommended for using Vectorier Editor.
+
+<img width="768" height="411" alt="Basic Setup Introduction" src="https://github.com/user-attachments/assets/ec0bb0c5-e3cb-4a9c-bd0d-abd48ad82f90" />
+
+## 1. Getting Familiar with the Unity Editor
+
+Vectorier Editor is built around the Unity Editor, so having a basic understanding of Unity's interface will make it much easier to use.
+
+You do not need to learn every feature of Unity before using Vectorier Editor. For this project, you mainly need to understand how to navigate the Scene view, use the Hierarchy and Inspector, and work with GameObjects.
+
+For a general introduction to the Unity Editor, we recommend following a Unity beginner tutorial:
+
+**Unity Editor Tutorial:**  
+[Unity Learn](https://learn.unity.com/)
+
+**Unity Editor Tutorial Video:**   
+(wip video)
+
+> You can skip this section if you are already familiar with the Unity Editor.
+
+## 2. Configure Scene Preferences
+
+Vectorier Editor allows you to customize several colors used by the editor.
+
+These settings are optional, but changing them is recommended because the default colors may not fit the visual style of your project.
+
+Open the Vectorier preferences from:
+
+**Edit → Preferences → Vectorier**
+
+Under the **Scene** settings, you can adjust the following colors:
+
+### Background
+
+Controls the background color of the Vectorier scene.
+
+Choose a color that makes your level and objects easy to see.
+
+### Background Prefab
+
+Controls the color used for background prefab objects.
+
+This can be used to visually separate background elements from other objects in the scene.
+
+### Selected Outline Children
+
+Controls the outline color of child objects when their parent is selected.
+
+### Selected Outline
+
+Controls the outline color of the currently selected object.
+
+### Recommended Setup
+
+A typical setup is to choose colors that clearly distinguish:
+
+- The scene background
+- Background objects
+- Selected objects
+- Child objects of the selected object
+
+The exact colors are up to you and may depend on the visual style of your project.
+
+---
+
+## 3. Organize the Unity Editor Layout
+
+After configuring the colors, it is recommended to arrange the Unity Editor layout so that the Vectorier tools are easier to access.
+
+You can drag Unity windows and panels to different locations by dragging their tabs.
+
+For example, you may want to place commonly used Vectorier windows closer to the Scene view or Inspector.
+
+The goal is simply to create a layout that keeps the tools you use most often within easy reach.
+
+There is no required layout, so use whichever arrangement feels most comfortable.
+
+---
+
+## 4. Configure the Scene Grid
+
+The Unity Scene view displays a grid that can be useful when positioning objects. However, Vectorier does not require the grid to be visible during normal use.
+
+To make the Scene view less cluttered, you can disable the grid.
+
+In the Scene view, open the **Grid and Snap** settings and disable the grid display.
+
+You can enable it again whenever you need it for positioning or alignment.
+
+---
+
+## 5. Configure Snap Settings
+
+Snap settings control how objects move when using the scene tools.
+
+For Vectorier, the recommended snap value depends on how precisely you want to position objects.
+
+### Position Snap
+
+A value of **1** is recommended when working with normal object placement.
+
+This provides a simple one-unit grid for positioning objects while still allowing reasonable precision.
+
+### Fine Positioning
+
+A value of **5** may be more convenient when working with larger objects or layouts where very small movements are unnecessary.
+
+Choose the value that best matches the scale of your project.
+
+> The recommended values are **1** or **5**. You can change them at any time depending on what you are currently working on.
+
+---
+
+## Finished
+
+Once you have configured the Unity layout, scene colors, grid visibility, and snap settings, the project is ready for normal Vectorier Editor use.
+
+You can now continue to the documentation for the specific tools and features you want to use.
