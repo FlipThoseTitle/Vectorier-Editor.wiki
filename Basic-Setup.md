@@ -14,25 +14,29 @@ You do not need to learn every feature of Unity before using Vectorier Editor. F
 
 For a general introduction to the Unity Editor, we recommend following a Unity beginner tutorial:
 
-**Unity Editor Tutorial:**  
-[Unity Learn](https://learn.unity.com/)
+Unity Tutorial Videos:   
+- [Unity Tutorial in 100 Seconds by Fireship](https://www.youtube.com/watch?v=iqlH4okiQqg)
+- [Unity Tutorial in 10 Minutes by Unitea](https://www.youtube.com/watch?v=RzP9f-aZFjI)
 
-**Unity Editor Tutorial Video:**   
-(wip video)
+<img width="524" height="381" alt="Unity Interface Introduction" src="https://github.com/user-attachments/assets/704a1752-dd65-4629-b90d-108c88833e37" />
 
-> You can skip this section if you are already familiar with the Unity Editor.
+> You can skip the section above if you are already familiar with the Unity Editor.
 
 ## 2. Configure Scene Preferences
 
-Vectorier Editor allows you to customize several colors used by the editor.
+Vectorier Editor was made with a custom editor theme in mind to reassemble the original editor by Nekki, which mostly consists of white background and a green selection outline. You can skip this if you don't care about custom theme, and wish to use the default theme of Unity.
 
-These settings are optional, but changing them is recommended because the default colors may not fit the visual style of your project.
+**These settings are optional, but changing them is recommended.**
 
-Open the Vectorier preferences from:
+1. Open the Unitypreferences from:   
+**Edit → Preferences → Colors**   
+<img width="242" height="368" alt="image" src="https://github.com/user-attachments/assets/aaf3ba6d-491c-48cc-be6a-0921e5a9841a" />
 
-**Edit → Preferences → Vectorier**
-
-Under the **Scene** settings, you can adjust the following colors:
+2. Adjust the following colors:   
+- `Background` to `F8F8F8`
+- `Background for Prefabs` to `F8F8F8`
+- `Selected Children Outline` to `59E600`, and set Alpha to `60`
+- `Selected Outline` to `59E600`, and set Alpha to `0`
 
 ### Background
 
