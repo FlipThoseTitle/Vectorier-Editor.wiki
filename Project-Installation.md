@@ -4,7 +4,6 @@ This page explains how to install Unity, download Vectorier Editor, and open the
 
 <img width="651" height="451" alt="Unity Hub" src="https://github.com/user-attachments/assets/0cb46d25-a646-40f8-aab4-97de6e02162b" />
 
-
 ## Requirements
 
 Vectorier Editor requires **Unity 6.0 or later**.
@@ -14,6 +13,8 @@ You will need to:
 * [Download Unity Hub](https://unity.com/unity-hub)
 * [Download Unity 6000.3.15f1](https://unity.com/releases/editor/whats-new/6000.3.15f1)
 * [Download Vectorier Editor Project](https://github.com/FlipThoseTitle/Vectorier-Editor/archive/refs/heads/main.zip)
+
+---
 
 ## 1. Install Unity Hub
 
