@@ -38,42 +38,34 @@ Vectorier Editor was made with a custom editor theme in mind to reassemble the o
 - `Selected Children Outline` to `59E600`, and set Alpha to `60`
 - `Selected Outline` to `59E600`, and set Alpha to `0`
 
-### Background
+<img width="535" height="421" alt="Colors" src="https://github.com/user-attachments/assets/44a0f8cf-cb3a-448b-9313-9e5c2ff0fd42" />
+
+### Background & Background Prefab
 
 Controls the background color of the Vectorier scene.
 
-Choose a color that makes your level and objects easy to see.
-
-### Background Prefab
-
-Controls the color used for background prefab objects.
-
-This can be used to visually separate background elements from other objects in the scene.
+<img width="550" height="279" alt="Background Colors" src="https://github.com/user-attachments/assets/8d25855d-852c-4568-9f10-f873165f1e88" />
 
 ### Selected Outline Children
 
 Controls the outline color of child objects when their parent is selected.
 
+<img width="314" height="220" alt="Selected Outline Children Color" src="https://github.com/user-attachments/assets/29eb105f-0906-446b-9a20-fa563edbd040" />
+
 ### Selected Outline
 
 Controls the outline color of the currently selected object.
 
-### Recommended Setup
-
-A typical setup is to choose colors that clearly distinguish:
-
-- The scene background
-- Background objects
-- Selected objects
-- Child objects of the selected object
-
-The exact colors are up to you and may depend on the visual style of your project.
+<img width="265" height="171" alt="Selected Outline Colors" src="https://github.com/user-attachments/assets/a1487056-fae9-47ab-9146-03e3c2d88f3c" />
 
 ---
 
 ## 3. Organize the Unity Editor Layout
 
-After configuring the colors, it is recommended to arrange the Unity Editor layout so that the Vectorier tools are easier to access.
+After configuring the colors, it is recommended to arrange the Unity Editor layout so that the Vectorier are easier to use.   
+This should be your default layout before setting everything up:
+
+<img width="960" height="515" alt="Unity Editor Layout Default" src="https://github.com/user-attachments/assets/24422838-4022-415d-8461-a9f7154573af" />
 
 You can drag Unity windows and panels to different locations by dragging their tabs.
 
