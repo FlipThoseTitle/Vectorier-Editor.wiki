@@ -111,5 +111,7 @@ If the project opens without any major errors in the Console, the installation i
 
 <img width="672" height="356" alt="image" src="https://github.com/user-attachments/assets/16f6b61c-2669-4ad0-80c8-0fad8f58e31e" />
 
+---
+
 ## Next
 - [Basic Setup](https://github.com/FlipThoseTitle/Vectorier-Editor/wiki/Basic-Setup)
