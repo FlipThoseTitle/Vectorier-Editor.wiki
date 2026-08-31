@@ -6,6 +6,8 @@ This page covers the basic setup recommended for using Vectorier Editor.
 
 <img width="768" height="411" alt="Basic Setup Introduction" src="https://github.com/user-attachments/assets/ec0bb0c5-e3cb-4a9c-bd0d-abd48ad82f90" />
 
+---
+
 ## 1. Getting Familiar with the Unity Editor
 
 Vectorier Editor is built around the Unity Editor, so having a basic understanding of Unity's interface will make it much easier to use.
@@ -21,6 +23,8 @@ Unity Tutorial Videos:
 <img width="524" height="381" alt="Unity Interface Introduction" src="https://github.com/user-attachments/assets/704a1752-dd65-4629-b90d-108c88833e37" />
 
 > You can skip the section above if you are already familiar with the Unity Editor.
+
+---
 
 ## 2. Configure Scene Preferences
 
@@ -88,33 +92,9 @@ Here's the recommended setup:
 
 The Unity Scene view displays a grid that can be useful when positioning objects. However, Vectorier does not require the grid to be visible during normal use.
 
-To make the Scene view less cluttered, you can disable the grid.
+To make the Scene view less cluttered, you can disable the grid:
 
-In the Scene view, open the **Grid and Snap** settings and disable the grid display.
-
-You can enable it again whenever you need it for positioning or alignment.
-
----
-
-## 5. Configure Snap Settings
-
-Snap settings control how objects move when using the scene tools.
-
-For Vectorier, the recommended snap value depends on how precisely you want to position objects.
-
-### Position Snap
-
-A value of **1** is recommended when working with normal object placement.
-
-This provides a simple one-unit grid for positioning objects while still allowing reasonable precision.
-
-### Fine Positioning
-
-A value of **5** may be more convenient when working with larger objects or layouts where very small movements are unnecessary.
-
-Choose the value that best matches the scale of your project.
-
-> The recommended values are **1** or **5**. You can change them at any time depending on what you are currently working on.
+<img width="551" height="339" alt="Grid" src="https://github.com/user-attachments/assets/fc9d7a4c-7e39-40cd-ad81-6ce85772214b" />
 
 ---
 
@@ -122,4 +102,5 @@ Choose the value that best matches the scale of your project.
 
 Once you have configured the Unity layout, scene colors, grid visibility, and snap settings, the project is ready for normal Vectorier Editor use.
 
-You can now continue to the documentation for the specific tools and features you want to use.
+# Next Steps
+- [h]()
