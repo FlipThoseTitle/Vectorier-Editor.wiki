@@ -67,13 +67,20 @@ This should be your default layout before setting everything up:
 
 <img width="960" height="515" alt="Unity Editor Layout Default" src="https://github.com/user-attachments/assets/24422838-4022-415d-8461-a9f7154573af" />
 
-You can drag Unity windows and panels to different locations by dragging their tabs.
+You can drag Unity windows and panels to different locations by dragging their tabs.   
+For example, you may want to place commonly used windows closer to the Hierarchy or Inspector.   
+The goal is simply to create a layout that keeps the tools you use most often within easy reach.   
+Here's the recommended setup:
 
-For example, you may want to place commonly used Vectorier windows closer to the Scene view or Inspector.
+1. Drag the toolbar from the top right and put it on top of the Scene View.
 
-The goal is simply to create a layout that keeps the tools you use most often within easy reach.
+2. Open `Vectorier` Tab on the top and select `Export`, `Import` and `Play Level`, then put these beside the Hierarchy on the left.
 
-There is no required layout, so use whichever arrangement feels most comfortable.
+3. Open `Vectorier` Tab and inside the tools, select `Move Visualizer`, and `Hide Tags`, then put these beside the Inspector on the right.
+
+4. Repeat steps 4, select `Dynamic Editor` and put it beside the Console on the Project Window below.
+
+**There is no required layout, so use whichever arrangement feels most comfortable.**
 
 ---
 
