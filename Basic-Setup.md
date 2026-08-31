@@ -102,5 +102,7 @@ To make the Scene view less cluttered, you can disable the grid:
 
 Once you have configured the Unity layout, scene colors, grid visibility, and snap settings, the project is ready for normal Vectorier Editor use.
 
+<img width="768" height="411" alt="image" src="https://github.com/user-attachments/assets/8da8aec4-5aed-4d98-835f-119a144a4f83" />
+
 # Next Steps
 - [h]()
