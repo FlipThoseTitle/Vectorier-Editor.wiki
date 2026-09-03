@@ -39,8 +39,7 @@ The level demonstrates how a scene can be organized, including:
 - How GameObjects can be arranged in the Hierarchy
 - How different parts of a level can be grouped
 - How objects can be named and sorted
-- How a finished level can be structured for easier development
-- Examples of how different elements can be set up together
+- How a finished level looks like
 
 You can open this scene and look through its Hierarchy to see how everything has been organized.
 
@@ -48,7 +47,7 @@ You can open this scene and look through its Hierarchy to see how everything has
 
 There is no requirement that every level must follow the exact same hierarchy as **LevelTemplate**.
 
-You could technically put everything directly into one large collection of GameObjects and still make a working level.
+You could technically chuck everything into the scene like a jackie chan, and still make a working level.
 
 However, as a project becomes larger, keeping everything organized makes it much easier to:
 
@@ -58,7 +57,7 @@ However, as a project becomes larger, keeping everything organized makes it much
 - Make changes later
 - Continue development without the scene becoming difficult to manage
 
-Think of **LevelTemplate** as an example of a clean and manageable way to structure a level, rather than a strict rule that must be followed.
+You can think of **LevelTemplate** as an example of a clean and the correct way to make a level.
 
 ---
 
@@ -72,18 +71,22 @@ Use **EmptyScene** when you want to create your own level from the ground up.
 
 It provides the minimum required setup while leaving the rest of the scene empty for you to build.
 
+Or you can also create a new scene if you would like, but you may have to add spawns and camera back in.
+
 ### Studying an Example
 
 Use **LevelTemplate** when you want to understand how a completed level can be structured.
 
 You can open the scene, expand its Hierarchy, and examine how the different parts of the level have been organized.
 
-You do not need to copy the structure exactly. Use it as a reference and adapt the organization to your own project.
+You do not need to copy the structure exactly. Use it as a reference for your own levels.
 
 ---
 
-## What's Next?
+## Next Steps
 
-This page is only an introduction to the provided template scenes.
+This page is only an introduction to the template scene.
 
-It does **not** explain what each GameObject, component, or object type does. Those details will be covered in the following pages, where the different parts of a Vectorier level will be explained in more detail.
+Next, we're going to be explaining how Vector's level works, what each GameObjects does, and what each element means. Those details will be covered in the following pages, where the different parts of a Vector's level will be explained in more detail.
+
+- [wip]()
