@@ -105,4 +105,5 @@ Once you have configured the Unity layout, scene colors, grid visibility, and sn
 <img width="768" height="411" alt="image" src="https://github.com/user-attachments/assets/8da8aec4-5aed-4d98-835f-119a144a4f83" />
 
 # Next Steps
-- [h]()
+After we have set up our editor, it's time to look at the scene.
+- [Understanding The Scene](https://github.com/FlipThoseTitle/Vectorier-Editor/wiki/Understanding-the-Scene)
