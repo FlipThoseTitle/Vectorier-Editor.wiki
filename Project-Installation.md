@@ -114,4 +114,5 @@ If the project opens without any major errors in the Console, the installation i
 ---
 
 ## Next
+After installing and opening up the project, next we will learn how to set up our editor.   
 - [Basic Setup](https://github.com/FlipThoseTitle/Vectorier-Editor/wiki/Basic-Setup)
