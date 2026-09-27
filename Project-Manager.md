@@ -217,6 +217,8 @@ Each location can be configured with:
 - **Hunter Mode** settings
 - Its level list
 
+<img width="418.2" height="450.6" alt="Locations" src="https://github.com/user-attachments/assets/b1fd6d0a-d143-41c1-bfad-f87272cfa674" />
+
 ### Location thumbnail
 
 Click the large thumbnail area to choose the location image.
@@ -225,32 +227,99 @@ Supported image formats are `.png`, `.jpg`, and `.jpeg`.
 
 ### Location name
 
-Use **Location Name** to set the internal name of the location.
-
-Vectorier prevents duplicate location names and updates the associated location image when the name changes.
+Use **Location Name** to set the name of the location.
 
 ### Classic Mode and Hunter Mode
 
 Each mode has its own settings for:
 
-- **Unlock Price**
-- **Stars Required**
-- **Subject**
-- **Subject Name**
-
-The subject can be either a **Track** or another **Location** when a star requirement is being used.
+- **Unlock Price**   
+The price for buying this locations.
+- **Stars Required**   
+How many stars until this location is unlocked.
+- **Subject**   
+Stars required from this location or levels. For example, this location required 3 stars from level 1-11.
+- **Subject Name**   
+Name of the location or levels for the star requirement.
 
 ### Location order
 
 The `▲` and `▼` buttons next to each location move it up or down in the list.
 
-This is useful when you want to change the order in which locations appear.
+This is used to you can change the order in which locations appear.
 
 ### Editing levels
 
 Click **Edit Levels** on a location to open its level editor.
 
-<!-- IMAGE PLACEHOLDER: Add a screenshot of a Location entry showing the thumbnail, name, Classic/Hunter settings, and Edit Levels button. -->
+<img width="482.3" height="95.9" alt="image" src="https://github.com/user-attachments/assets/509d1feb-3361-4340-95a1-a7a076594f73" />
+
+### Levels Mode Selection
+
+Level usually has two mode, being `Story` and `Bonus`. You can decide which mode to edit.
+
+<img width="255" height="271" alt="image" src="https://github.com/user-attachments/assets/59d08716-7cd4-4846-acd5-6e10431f66b1" />
+
+### Levels
+
+Level has many configuration that allows you to edit. We will be going over all of the options shown in the Project Manager.
+
+<img width="485.1" height="700" alt="Locations" src="https://github.com/user-attachments/assets/423d9e68-a6ea-4120-b127-8ac30cd3492a" />
+
+### Level XML Path
+
+Level XML path is the level file. You can choose to browse for external file, or you can also export the current scene into an XML.
+
+### Level Display Name
+
+This is the Display name of the level, you can set it to anything. Example: **`"Escape From Downtown"`**.
+
+### Level Configuration
+
+There are configuration that you can set for your levels:
+
+- **Unlock Price**    
+The price for buying this levels.
+- **Stars Required**   
+How many stars until this levels is unlocked.
+- **Subject**   
+Stars required from this location or levels. For example, this location required 3 stars from level 1-11.
+- **Subject Name**   
+Name of the location or levels for the stars requirement.
+- **Tricks**   
+This allows users to add the trick that will be used in the levels. This should show up on the trick buying menu before the player enters the level.
+
+### Level Stars Template
+
+You can configure how the player will earn a 3 stars for that levels. There are 3 options
+
+- **Completed**   
+The player has completed this level.
+- **Bonuses**   
+The player has collected all of the bonuses.
+- **Tricks**   
+The player has performed all tricks.
+
+<img width="335" height="117" alt="Level Stars" src="https://github.com/user-attachments/assets/3f757e2c-797a-43a5-89be-ec20c230ed46" />
+
+### Level Rewards Template
+
+You can configure how much coins the player will get when they completed the level, there are 3 options:
+
+- **1 Star Coins**   
+How much coins the player earns if they get 1 star.
+- **2 Star Coins**   
+How much coins the player earns if they get 2 star.
+- **3 Star Coins**   
+How much coins the player earns if they get 3 star.
+
+<img width="345" height="123" alt="Level Rewards" src="https://github.com/user-attachments/assets/f49c0bbd-9d41-46a8-ad80-fb946967dbab" />
+
+### Level Videos
+
+You can decide if this level will player a video, at the beginning or at the end of the levels. This can be seen in the final Techpark levels.
+
+<img width="240" height="83" alt="Level Videos" src="https://github.com/user-attachments/assets/3c998b78-157a-4bee-b399-ff66ecbfb940" />
 
 ## Tricks
 
